@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заказ поездки</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><h1>Сервис заказа поездок</h1>
+<section class="panel"><h2>Регистрация</h2><input id="reg-user" placeholder="Логин"><input id="reg-pass" type="password" placeholder="Пароль">
+<select id="reg-role"><option value="passenger">Пассажир</option><option value="driver">Водитель</option></select><button onclick="register()">Зарегистрироваться</button></section>
+<section class="panel"><h2>Вход</h2><input id="login-user" placeholder="Логин"><input id="login-pass" type="password" placeholder="Пароль"><button onclick="login()">Войти</button></section>
+<section class="panel"><h2>Рабочая область</h2><p id="identity">Не выполнен вход</p>
+<div id="passenger" hidden><h3>Создать заказ</h3><input id="from" placeholder="Откуда"><input id="to" placeholder="Куда"><input id="price" type="number" placeholder="Цена"><button onclick="createOrder()">Создать</button><div id="my-orders"></div></div>
+<div id="driver" hidden><h3>Доступные заказы</h3><div id="open-orders"></div></div><pre id="log"></pre></section></main><script src="/static/app.js"></script></body></html>
